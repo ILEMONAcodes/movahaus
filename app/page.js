@@ -155,7 +155,14 @@ export default function Home() {
       <Wave fill="#E8DCCB" />
       <section className="cafe" id="cafe">
         <div className="wrap cafe-grid">
-          <img className="arch" src="/images/cafe-cups.jpg" alt="Mova Haus branded café cups" />
+          <div className="cafe-visual">
+            <img className="cafe-main" src="/images/cafe-cup-hand.jpg" alt="Hand holding a Mova Haus fruit tea with the mh sticker" />
+            <img className="cafe-overlap" src="/images/cafe-cup-hand-2.jpg" alt="Smiling client holding her Mova Haus café drink" />
+            <div className="cafe-badge"><img src="/images/mh-monogram-brown.png" alt="" /></div>
+            <div className="cafe-drinks">
+              <span>Matcha latte</span><span>Bubble tea</span><span>Fruit teas</span>
+            </div>
+          </div>
           <div>
             <h2>Stay for<br />the matcha</h2>
             <p className="lede">Movement, then stillness. Our café serves matcha drinks, bubble tea and fruit teas — the perfect end to class, or a reason to come by on its own.</p>
