@@ -156,8 +156,8 @@ export default function Home() {
       <section className="cafe" id="cafe">
         <div className="wrap cafe-grid">
           <div className="cafe-visual">
-            <img className="cafe-main" src="/images/cafe-cup-hand.jpg" alt="Hand holding a Mova Haus fruit tea with the mh sticker" />
-            <img className="cafe-overlap" src="/images/cafe-cup-hand-2.jpg" alt="Smiling client holding her Mova Haus café drink" />
+            <img className="cafe-main" src="/images/cafe-cup-fruit-tea.jpg" alt="Mova Haus fruit tea cup with mh sticker" />
+            <img className="cafe-overlap" src="/images/cafe-cup-matcha.jpg" alt="Mova Haus matcha latte cup with mh sticker" />
             <div className="cafe-badge"><img src="/images/mh-monogram-brown.png" alt="" /></div>
             <div className="cafe-drinks">
               <span>Matcha latte</span><span>Bubble tea</span><span>Fruit teas</span>
