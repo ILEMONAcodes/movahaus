@@ -26,7 +26,11 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-img">
-            <img className="arch" src="/images/cafe-drinks-group.jpg" alt="Mova Haus clients with café drinks in the studio" />
+            <div className="hero-ring" aria-hidden="true" />
+            <img className="hero-circle" src="/images/cafe-drinks-group.jpg" alt="Mova Haus clients holding their café drinks in the studio" />
+            <img className="hero-mini" src="/images/hero-reformer.jpg" alt="Man lunging on a reformer at Mova Haus" />
+            <span className="hero-chip chip-a">Reformer · Mat · Yoga</span>
+            <span className="hero-chip chip-b">Jahi, Abuja</span>
             <div className="badge">
               <img src="/images/mh-monogram-cream.png" alt="" />
               <span>Movement<br />&amp; stillness</span>
@@ -46,8 +50,8 @@ export default function Home() {
       <section id="about">
         <div className="wrap about-grid">
           <div className="about-imgs">
-            <img className="arch" src="/images/studio-clean.jpg" alt="Inside the Mova Haus reformer studio" />
-            <img className="round" src="/images/reception-clean.jpg" alt="Clients at the Mova Haus reception" />
+            <img className="blob" src="/images/hero-reformer.jpg" alt="Inside the Mova Haus reformer studio" />
+            <img className="about-circle" src="/images/reception-clean.jpg" alt="Clients at the Mova Haus reception" />
           </div>
           <div className="about-copy">
             <h2>More than<br />a studio</h2>
@@ -184,9 +188,9 @@ export default function Home() {
             <p className="lede">Real sessions, real people — from reformer mornings to community events.</p>
           </div>
           <div className="community-grid">
-            <img className="arch" src="/images/reformer-class.jpg" alt="Reformer class in session at Mova Haus" />
-            <img className="arch" src="/images/men-reformer.jpg" alt="Men training on reformers at Mova Haus" />
-            <img className="arch" src="/images/event-group.jpg" alt="Mova Haus community event" />
+            <figure className="life-oval"><img src="/images/reformer-class.jpg" alt="Group mat class at Mova Haus" /></figure>
+            <figure className="life-circle"><img src="/images/reformer-room.jpg" alt="Reformer training at Mova Haus" /></figure>
+            <figure className="life-squircle"><img src="/images/event-group.jpg" alt="Mova Haus community event" /></figure>
           </div>
         </div>
       </section>
