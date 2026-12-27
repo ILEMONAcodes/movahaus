@@ -23,7 +23,7 @@ export default function ClassesPage() {
         <div className="wrap">
           {classes.map((c) => (
             <article className="class-row" key={c.slug}>
-              <img className="arch" src={c.image} alt={c.alt} />
+              <img className="row-img" src={c.image} alt={c.alt} />
               <div>
                 <h3>{c.name}</h3>
                 <p>{c.long}</p>
